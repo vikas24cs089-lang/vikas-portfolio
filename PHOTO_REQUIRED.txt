@@ -1,0 +1,4 @@
+PROFILE PHOTO STATUS
+The website is configured to load images/profile.jpg on the Home and Bio-Data pages.
+The previously uploaded profile.jpeg could not be retrieved in this workspace, so no substitute image has been inserted.
+To add your actual photograph, copy your photo into this folder and rename it to profile.jpg.
